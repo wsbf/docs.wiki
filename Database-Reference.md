@@ -218,15 +218,26 @@ liblabel
 Contains records for every music label in the music library.
 
 ```
-libplaylist
+playlist
 
-	username
-	playlist_name
 	playlistID
-	showID
+	username
+	name
 ```
 
-Currently unused, but it could be used by users to prepare playlists for their shows.
+Contains records of playlists that users can create for their shows.
+
+```
+playlist_track
+
+	playlistID
+	num
+	albumID
+	disc_num
+	track_num
+```
+
+Contains the tracks of the playlists in the `playlist` table.
 
 ```
 libreview
