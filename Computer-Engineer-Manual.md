@@ -66,6 +66,7 @@ In addition, other staff positions may be set when they are filled:
 	jazz@wsbf.net
 	hiphop@wsbf.net
 	history@wsbf.net
+	live@wsbf.net
 	loudrock@wsbf.net
 	news@wsbf.net
 	rpm@wsbf.net
@@ -227,7 +228,7 @@ Files
 The senior staff use the "fishbowl" at the start of each semester to prioritize DJs by quality, so that the best DJs receive the best schedule options for the semester.
 
 1. Archive the fishbowl. The `fishbowl` table is copied to `fishbowl_log` and then cleared.
-2. Open the fishbowl config file at `/var/www/wsbf/wizbif/api/fishbowl/config.php` and set the semester (`SPRING` or `FALL`), the start date for counting CD reviews, and the deadline for DJs to submit their fishbowl application. Make sure that the deadline is before the senior staff meeting on the night of show picks.
+2. Open the fishbowl config file at `wizbif/api/fishbowl/config.php` and set the semester (`SPRING` or `FALL`), the start date for counting CD reviews, and the deadline for DJs to submit their fishbowl application. Make sure that the deadline is before the senior staff meeting on the night of show picks.
 3. Notify all active DJs that they are required to fill out their applications by the deadline.
 4. After the deadline, let the senior staff rate each of the applications.
 5. Print the results of the fishbowl. The first bowl contains the highest-rated DJs, and so on. The order within each fishbowl is random.
@@ -237,7 +238,7 @@ The senior staff use the "fishbowl" at the start of each semester to prioritize 
 DJs use the "cart machine" to play station IDs, public service announcements, underwritings, and other non-musical audio clips.
 
 1. Make sure that the audio file is an MP3. Use an application like `ffmpeg` or a website like [media.io](http://media.io) to convert files.
-2. Move the audio file into `/var/www/wizbif/ZAutoLib/carts/` on George.
+2. Move the audio file into `ZAutoLib/carts/` on George.
 3. Log in to [phpmyadmin](https://wsbf.net/phpmyadmin/), select the `def_cart_type` table, and find the `cart_typeID` of the audio file.
 4. Select the `libcart` table and insert a new record. Select the start and end dates to air the PSA, the `cart_typeID`, the title, and the filename. Leave any other fields blank. Use the existing records to guide your choices.
 5. Reload the Cart Machine in Studio A and confirm that the new cart appears.
