@@ -3,6 +3,21 @@ This page describes the structure and purpose of each table in the WSBF database
 ## Tables
 
 ```
+alumni
+
+	alumniID
+	name
+	email
+	website
+	story
+	current_location
+	positions_held
+	years_active
+```
+
+Contains records of alumni stories, apparently added by alumni themselves.
+
+```
 def_airability
 
 	airabilityID
@@ -135,22 +150,6 @@ fishbowl_log
 ```
 
 Contains records of actions by users that earn fishbowl points.
-
-```
-history
-
-	historyID
-	contributor_name
-	contributor_email
-	contributor_website
-	contributor_story
-	current_location
-	positions_held
-	years_active
-	mailing_address
-```
-
-Contains records of alumni stories, apparently added by alumni themselves.
 
 ```
 libaction
