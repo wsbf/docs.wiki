@@ -18,6 +18,17 @@ alumni
 Contains records of alumni stories, apparently added by alumni themselves.
 
 ```
+checkout
+
+	checkoutID
+	username (-> users)
+	albumID (-> libalbum)
+	expiration_date
+```
+
+Contains records of every checkout on albums in the music library.
+
+```
 def_airability
 
 	airabilityID
