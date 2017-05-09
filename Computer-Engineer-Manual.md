@@ -42,42 +42,52 @@ WSBF has two domains:
 
 The following sub-domains should be defined in the DNS settings:
 
-	dev.wsbf.net
-	m.wsbf.net
-	www.wsbf.net
+```
+dev.wsbf.net
+eas.wsbf.net
+m.wsbf.net
+www.wsbf.net
+```
 
 Namecheap also provides email forwarding from `*@wsbf.net` to the personal emails of senior staff. Consequently, these email forwarding rules must be updated whenever staff changes.
 
 The following senior staff emails should always be set:
 
-	announcer@wsbf.net
-	chief@wsbf.net
-	computer@wsbf.net
-	events@wsbf.net
-	gm@wsbf.net
-	member@wsbf.net
-	music@wsbf.net
-	production@wsbf.net
-	promo@wsbf.net
+```
+announcer@wsbf.net
+chief@wsbf.net
+computer@wsbf.net
+events@wsbf.net
+gm@wsbf.net
+member@wsbf.net
+music@wsbf.net
+production@wsbf.net
+promo@wsbf.net
+```
 
 In addition, other staff positions may be set when they are filled:
 
-	equipment@wsbf.net
-	jazz@wsbf.net
-	hiphop@wsbf.net
-	history@wsbf.net
-	live@wsbf.net
-	loudrock@wsbf.net
-	news@wsbf.net
-	rpm@wsbf.net
-	world@wsbf.net
+```
+equipment@wsbf.net
+jazz@wsbf.net
+hiphop@wsbf.net
+history@wsbf.net
+live@wsbf.net
+loudrock@wsbf.net
+news@wsbf.net
+rpm@wsbf.net
+world@wsbf.net
+```
 
 ## Firewall
 
 Since WSBF's computing infrastructure exists on Clemson University's `130.127` network, WSBF computers are subject to the campus firewall, which allows outgoing traffic but blocks unrequested incoming traffic. CCIT maintains a list of exceptions for WSBF computers. The following ports should be allowed to receive incoming traffic:
 
-	wsbf.net:80 (http)
-	wsbf.net:443 (https)
+```
+wsbf.net:80 (http)
+wsbf.net:443 (https)
+wsbf.net:8000 (icecast2)
+```
 
 All other ports on all WSBF computers should be kept in the default firewall policy. The above exceptions essentially mean that the web server should be allowed to serve content and the audio stream to the Internet. Use the Clemson VPN to access other services such as SSH from off-campus.
 
@@ -127,99 +137,119 @@ Within each computer there is a set of critical files and software that must be 
 
 Software
 
-	apache2
-	icecast2
-	letsencrypt
-	mysql
-	php5
-	phpmyadmin
-	samba
+```
+apache2
+icecast2
+letsencrypt
+mysql
+php5
+phpmyadmin
+samba
+```
 
 Files
 
-	/etc/
-	├── apache2/
-	│   ├── sites-available/
-	│   │   ├── 000-default
-	│   │   ├── dev.wsbf.net
-	│   │   ├── new.wsbf.net
-	│   │   ├── wsbf.clemson.edu
-	│   │   └── wsbf.net
-	│   ├── sites-enabled/
-	│   │   └── ... (symlinks to files in sites-available/)
-	│   └── apache2.conf
-	├── php5/apache2/
-	│   └── php.ini
-	└── samba/
-	    └── smb.conf
+```
+/etc/
+├── apache2/
+│   ├── sites-available/
+│   │   ├── 000-default
+│   │   ├── dev.wsbf.net
+│   │   ├── new.wsbf.net
+│   │   ├── wsbf.clemson.edu
+│   │   └── wsbf.net
+│   ├── sites-enabled/
+│   │   └── ... (symlinks to files in sites-available/)
+│   └── apache2.conf
+├── php5/apache2/
+│   └── php.ini
+└── samba/
+    └── smb.conf
 
-	/home/compe/
-	├── certbot-auto
-	└── RIPPED_MUSIC/
-		├── albums/
-		└── carts/
+/home/compe/
+├── certbot-auto
+└── RIPPED_MUSIC/
+	├── albums/
+	└── carts/
 
-	/var/www/
-	├── blog/
-	├── camera/
-	├── wsbf/
-	└── ZAutoLib/
+/var/www/
+├── blog/
+├── camera/
+├── wsbf/
+└── ZAutoLib/
+```
 
 ### 130.127.17.5 (Automatrix)
 
 Software
 
-	ZAutomate
+```
+ZAutomate
+```
 
 Files
 
-	/hompe/compe/
-	└── zautomate
+```
+/hompe/compe/
+└── zautomate
 
-	/hompe/dj/Desktop/
-	└── (shortcut to start ZAutomate)
+/hompe/dj/Desktop/
+└── (shortcut to start ZAutomate)
+```
 
 ### 130.127.17.6 (Transcode)
 
 Software
 
-	darkice
+```
+darkice
+```
 
 Files
 
-	/home/compe/
-	├── darkice.cfg
-	└── README.txt
+```
+/home/compe/
+├── darkice.cfg
+└── README.txt
 
-	/usr/local/bin/
-	└── darkice_start_on_boot.sh
+/usr/local/bin/
+└── darkice_start_on_boot.sh
+```
 
 ### 130.127.17.39 (John)
 
 Software
 
-	samba
-	streamripper
+```
+samba
+streamripper
+```
 
 Files
 
-	/etc/samba/
-	└── smb.conf
+```
+/etc/samba/
+└── smb.conf
 
-	/usr/local/bin/
-	└── streamripper_start_on_boot.sh
+/usr/local/bin/
+└── streamripper_start_on_boot.sh
+```
 
 ### 130.127.17.42 (Ringo)
 
 Software
 
-	automysqlbackup
-	mysql
+```
+automysqlbackup
+mysql
+```
 
 Files
 
-	/etc/defaults
-	└── automysqlbackup
+```
+/etc/defaults
+└── automysqlbackup
+```
 
 ## Miscellaneous Tasks
 
@@ -257,9 +287,8 @@ The current website doesn't have an automated way for users to reset their own p
 Here are some solutions to common problems that have occurred before. In general, if you can't solve a problem, contact a former computer engineer. Some former engineers are listed here with most recent first:
 
 - Ben Shealy `bentshermann@gmail.com`
-* Yates Monteith `jymonte@g.clemson.edu`
-* David Cohen `dcohenii@gmail.com`
-* Zach Musgrave `zmusgrave@gmail.com`
+- Yates Monteith `jymonte@g.clemson.edu`
+- David Cohen `dcohenii@gmail.com`
 
 ### Power Outages
 
