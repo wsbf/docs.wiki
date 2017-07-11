@@ -282,6 +282,31 @@ The current website doesn't have an automated way for users to reset their own p
 2. Go to the `password_reset` table and find the user's transaction.
 3. Email the user with a link to the password reset page. This link should have the form `https://wsbf.net/login/#/reset-password/[transaction id]`. Warn the user that the link will eventually expire.
 
+### Getting a Logbook Dump
+
+Sometimes the General Manager has to provide a dump of the logbook over a few days for BMI college radio. The easiest way to get a dump is to export a query from phpMyAdmin:
+
+1. Login to phpMyAdmin, go to `wsbf` database, `logbook` table, select "Search"
+2. Use the `time_played` column to search for tracks within the specified dates (ex. `BETWEEN 2017-07-12 AND 2017-07-14`)
+3. Under "Query results operations", select "Export"
+4. Under "Format", choose "CSV for MS Excel"
+5. To add column headers, change "Export method" to "Custom" and scroll down to "Format-specific options"
+6. Export the CSV file
+7. Open the file in a spreadsheet program to format it however you want
+
+I recommend that you keep only the following columns:
+- `lb_album_code`
+- `lb_rotation`
+- `lb_disc_num`
+- `lb_track_num`
+- `lb_track_name`
+- `lb_artist`
+- `lb_album`
+- `lb_label`
+- `time_played`
+
+Although you may want to keep even fewer columns at your discretion.
+
 ## Troubleshooting
 
 Here are some solutions to common problems that have occurred before. In general, if you can't solve a problem, contact a former computer engineer. Some former engineers are listed here with most recent first:
