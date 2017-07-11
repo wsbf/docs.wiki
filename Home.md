@@ -1,14 +1,5 @@
 Welcome to the WSBF docs wiki! This wiki contains everything that the Computer Engineer at WSBF needs to know about WSBF's computing resources.
 
-- Domains and Email Forwarding
-- Firewall
-- Hardware Infrastructure
-- Inventory
-- Files and Software Infrastructure
-- Database Reference
-- Miscellaneous Tasks
-- Troubleshooting
-
 The role of the Computer Engineer is to maintain the station's computing resources, which include the website and studio software. The computer engineer should be able to work with remote file systems (Secure Shell), databases, and websites. Contact the previous engineer for password information.
 
 Here is a reference of programming languages that are used throughout WSBF:
