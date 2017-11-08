@@ -23,6 +23,10 @@ We have a bunch of computers:
 
 ... I think that's all of them. It's always been a hassle to manage all of these machines, and there's this constant feeling of discomfort in the background because something could go wrong with any of them at any time. However, there's this practice called "configuration management" which apparently alleviates this burden, and Ansible is one of the leading products in this domain. Might be worth researching at some point.
 
-### Caching
+### Client-side Caching
 
 An issue that has occurred frequently as I update the website is that users don't see the change because their browser caches client-side files and doesn't download the new files without a hard refresh (something like Ctrl-Shift-R in most browsers). I have heard that there are HTTP header fields that can control how files are cached but I haven't researched them at all. There might be a way to specify these HTTP fields such that browsers know when to invalidate cached files.
+
+### Security testing
+
+I have tried to write code for WSBF that is secure, and fortunately for us, CCIT periodically tests websites on Clemson's network for security vulnerabilities. That being said, it would be good to have some documentation for doing security tests. Some tools that have been suggested to me are __OWASP Zap__ and __Nikto__. These tools can help us plug security holes that could otherwise allow unauthorized people to access our servers and data and whatnot.
