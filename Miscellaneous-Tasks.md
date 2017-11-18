@@ -51,3 +51,12 @@ I recommend that you keep only the following columns:
 - `time_played`
 
 Although you may want to keep even fewer columns at your discretion.
+
+### Renewing SSL Certificates
+
+Let's Encrypt provides SSL certificates at no cost, so we have a certificate for `wsbf.net`. The certificate must be renewed every 90 days, and as computer engineer you should get an email when it's about to expire. To renew the certificate, login to George and run:
+```
+certbot renew
+```
+
+NOTE: There's a cron job on the webserver that's supposed to renew the certificates periodically but it never seems to work and I'm not sure why. If you can get that job to work, you won't have to renew manually.
