@@ -25,7 +25,7 @@ The current website doesn't have an automated way for users to reset their own p
 
 1. When someone requests a password reset, they should email after they submit the request.
 2. Go to the `password_reset` table and find the user's transaction.
-3. Email the user with a link to the password reset page. This link should have the form `https://wsbf.net/login/#/reset-password/[transaction id]`. Warn the user that the link will eventually expire.
+3. Email the user with a link to the password reset page. This link should have the form `https://wsbf.net/login/#!/reset-password/[transaction id]`. Warn the user that the link will eventually expire.
 
 ### Getting a Logbook Dump
 
