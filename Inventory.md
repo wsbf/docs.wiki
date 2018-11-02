@@ -16,7 +16,6 @@ __TODO__: Update Automatrix
 		<th>Purpose</th>
 		<th>Notes</th>
 	</tr>
-
 	<tr>
 		<td>John</td>
 		<td>Engr. Closet</td>
@@ -30,7 +29,6 @@ __TODO__: Update Automatrix
 		<td>Digital library, archives</td>
 		<td>Acquired from Devereaux. The power supply will probably die before anything else.</td>
 	</tr>
-
 	<tr>
 		<td>Paul</td>
 		<td>Engr. Closet</td>
@@ -44,7 +42,6 @@ __TODO__: Update Automatrix
 		<td>Old web server for `wsbf.clemson.edu`, RDS Encoding/Decoding</td>
 		<td>It is very old and will probably stop working before any other computer, likely from a dead hard drive.</td>
 	</tr>
-
 	<tr>
 		<td>George</td>
 		<td>Engr. Closet</td>
@@ -58,7 +55,6 @@ __TODO__: Update Automatrix
 		<td>Web server, MySQL database, IceCast server</td>
 		<td>Acquired from Devereaux. The power supply will probably die before anything else.</td>
 	</tr>
-
 	<tr>
 		<td>Ringo</td>
 		<td>Engr. Closet</td>
@@ -72,7 +68,6 @@ __TODO__: Update Automatrix
 		<td>Database replication</td>
 		<td>Acquired from Devereaux. The power supply will probably die before anything else.</td>
 	</tr>
-
 	<tr>
 		<td>Transcode</td>
 		<td>Studio B</td>
@@ -86,7 +81,6 @@ __TODO__: Update Automatrix
 		<td>DarkIce server (transforms audio input from studio hub to digital audio stream for IceCast server)</td>
 		<td>This is the oldest machine in WSBF. Its hardware limits the number of different streams (in terms of format and bitrate) that we can offer to online listeners.</td>
 	</tr>
-
 	<tr>
 		<td>(unnamed)</td>
 		<td>Studio A</td>
@@ -100,7 +94,6 @@ __TODO__: Update Automatrix
 		<td>Logbook, webcam, web browsing for DJs</td>
 		<td>Acquired from Devereaux. The power supply will probably die before anything else.</td>
 	</tr>
-
 	<tr>
 		<td>Automatrix</td>
 		<td>Studio A</td>
@@ -114,7 +107,6 @@ __TODO__: Update Automatrix
 		<td>ZAutomate (Cart Machine, DJ Studio, Automation)</td>
 		<td></td>
 	</tr>
-
 	<tr>
 		<td>Music Director</td>
 		<td>Lounge</td>
@@ -128,7 +120,6 @@ __TODO__: Update Automatrix
 		<td>Rip CDs to digital library, print labels for CDs</td>
 		<td>It has ~8 CD drives</td>
 	</tr>
-
 	<tr>
 		<td>Production</td>
 		<td>Studio B</td>
