@@ -22,8 +22,6 @@ Files
 │   ├── sites-available/
 │   │   ├── 000-default
 │   │   ├── dev.wsbf.net
-│   │   ├── new.wsbf.net
-│   │   ├── wsbf.clemson.edu
 │   │   └── wsbf.net
 │   ├── sites-enabled/
 │   │   └── ... (symlinks to files in sites-available/)
