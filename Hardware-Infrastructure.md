@@ -4,15 +4,13 @@ All of WSBF's hardware resources are located in the WSBF suite. They are listed 
 
 Paul is a Windows server who runs an RDS program for the radio stream.
 
-* Paul also currently has the old site for `wsbf.clemson.edu` and some other old but possibly important files that need to be sorted through.
-
 ### 130.127.17.4 (George)
 
-George is the web server. George runs the Apache web server, the MySQL database, and Icecast, which serves the audio stream from Transcode. George mounts ZAutoLib through John, and also hosts RIPPED_MUSIC with Samba, so that albums and carts can be transferred remotely.
+George is the web server. George runs the Apache web server, the MySQL database, and Icecast, which serves the audio stream from Transcode. George mounts Jemaine through John, and also hosts RIPPED_MUSIC with Samba, so that albums and carts can be transferred from the Music Director's PC remotely.
 
 ### 130.127.17.5 (Automatrix)
 
-Automatrix is the Linux machine in Studio A. It runs ZAutomate, which includes Automation, the DJ Studio, and the Cart Machine. Automatrix mounts ZAutoLib through John.
+Automatrix is the Linux machine in Studio A. It runs ZAutomate, which includes Automation, the DJ Studio, and the Cart Machine. Automatrix mounts Jemaine through John.
 
 ### 130.127.17.6 (Transcode)
 
@@ -26,7 +24,6 @@ This drive holds a complete backup of the music library, which is used by ZAutom
 #### /dev/sdc1 (Bret - Formerly Archibald)
 This drive holds older show archives, and a duplicate manual backup of the music library.
 
-
 ### 130.127.17.40
 
 This machine doesn't have a name, but it is the Windows machine in Studio A. It runs the online logbook for DJs and the webcam.
@@ -37,4 +34,4 @@ Currently, the two computers in Studio A share a keyboard and mouse (probably by
 
 Ringo is the replication slave for the MySQL database on George. Ringo runs a copy of the database and updates it whenever the master database updates. Ringo also creates periodic backups of the database with `automysqlbackup`.
 
-__TODO__: Of course, there is more hardware involved in transmitting the audio stream from Studio A to the studio hub in Studio B and the transmitter shack on Kite Hill, but they are generally managed by the Chief Engineer. At some point the backup automation computer in the shack should be documented here.
+# Of course, there is more hardware involved in transmitting the audio stream from Studio A to the studio hub in Studio B and the transmitter shack on Kite Hill, but they are generally managed by the Chief Engineer. At some point the backup automation computer in the shack should be documented here.
