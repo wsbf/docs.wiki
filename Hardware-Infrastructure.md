@@ -20,7 +20,7 @@ Transcode is a Linux machine currently located in Studio B. It runs Darkice, whi
 
 John is the archiver. John records everything that is on air and writes each show to a file. John also mounts the raid arrays hosting files for other computers and as archives using samba from /media.
 #### /dev/sdd1 (Jemaine - Formerly ZAutoLib)
-This drive holds a complete backup of the music library, which is used by ZAutomate so that DJ's can play PSAs, Tracks digitally, and for Automation. It also holds recent show archives.
+This drive holds the primary copy of the music library, which is used by ZAutomate so that DJ's can play PSAs, Tracks digitally, for Automation, and for the website. It also holds recent show archives.
 #### /dev/sdc1 (Bret - Formerly Archibald)
 This drive holds older show archives, and a duplicate manual backup of the music library.
 
