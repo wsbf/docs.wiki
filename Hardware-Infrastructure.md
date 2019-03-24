@@ -3,6 +3,7 @@ All of WSBF's hardware resources are located in the WSBF suite. They are listed 
 ### 130.127.17.2 (Paul)
 
 Paul is a Windows server who runs an RDS program for the radio stream.
+_As of 2018, this is currently broken._
 
 ### 130.127.17.4 (George)
 
@@ -20,19 +21,20 @@ Transcode is a Linux machine currently located in Studio B. It runs Darkice, whi
 
 John is the archiver. John records everything that is on air and writes each show to a file. John also mounts the raid arrays hosting files for other computers and as archives using samba from /media.
 #### /dev/sdd1 (Jemaine - Formerly ZAutoLib)
-This drive holds the primary copy of the music library, which is used by ZAutomate so that DJ's can play PSAs, Tracks digitally, for Automation, and for the website. It also holds recent show archives.
+This drive holds the primary copy of the music library, which is used by ZAutomate so that DJ's can play PSAs and Tracks digitally. It is also used for Automation, and for the website. It holds recent show archives.
 #### /dev/sdc1 (Bret - Formerly Archibald)
-This drive holds older show archives, and a duplicate manual backup of the music library.
+This drive holds older show archives (before around February 2018).
 
-### 130.127.17.40
+### 130.127.17.40 (Assistantx)
 
-This machine doesn't have a name, but it is the Windows machine in Studio A. It runs the online logbook for DJs and the webcam.
+This is the Windows machine in Studio A. It runs the online logbook for DJs and the webcam.
 
 Currently, the two computers in Studio A share a keyboard and mouse (probably by some kind of USB splitter magic), and they each run a program called Synergy that tracks the mouse crossing screens. Automatrix could assume the functions of this Windows machine, and remove the need for Synergy, but there is a risk that DJs browsing the Internet on Automatrix might play audio from a web page that would be inadvertently put on air.
 
 ### 130.127.17.42 (Ringo)
 
 Ringo is the replication slave for the MySQL database on George. Ringo runs a copy of the database and updates it whenever the master database updates. Ringo also creates periodic backups of the database with `automysqlbackup`.
+_As of 2018, this has not been checked._
 
 ## Other Machines
 Of course, there is more hardware involved in transmitting the audio stream from Studio A to the studio hub in Studio B and the transmitter shack on Kite Hill, but they are generally managed by the Chief Engineer. At some point the backup automation computer in the shack should be documented here.
