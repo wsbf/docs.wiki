@@ -36,17 +36,17 @@ Files
 /home/compe/
 ├── certbot-auto
 └── RIPPED_MUSIC/
-	├── albums/
-	└── carts/
+    ├── albums/
+    └── carts/
 
 /var/www/
 ├── blog/
 ├── camera/
 ├── wsbf/
-	└── client_build/dj/storage
-		(symlinks to appropriate drives)
-		├── music -> Jemaine
-		└── shows -> Bret*
+│   └── client_build/dj/storage
+│       │   (symlinks to appropriate drives)
+│       ├── music -> Jemaine
+│       └── shows -> Bret*
 ├── Bret/     (mount)
 └── Jemaine/  (mount)
 ```
