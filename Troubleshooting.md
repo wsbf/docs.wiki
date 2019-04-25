@@ -1,5 +1,5 @@
 Here are some solutions to common problems that have occurred before. In general, if you can't solve a problem, contact a former computer engineer. Some former engineers are listed here with most recent first:
-
+- Harold Hyte `me@haroldhyte.com`
 - Ben Shealy `bentshermann@gmail.com`
 - Yates Monteith `jymonte@g.clemson.edu`
 - David Cohen `dcohenii@gmail.com`
