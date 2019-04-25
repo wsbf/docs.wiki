@@ -124,3 +124,11 @@ Files
 /etc/defaults
 └── automysqlbackup
 ```
+
+### (Music Director)
+
+Software
+
+```
+dbPoweramp Batch Ripper (License info obtained from computer@wsbf.net)
+```
