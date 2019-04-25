@@ -1,4 +1,5 @@
 Within each computer there is a set of critical files and software that must be maintained. In general, these computers should be able to run the following software as long as they are using a modern version of Ubuntu.
+If changes need to be made to one of the linux computers, this can be done remotely via SSH as long as the computer attempting this connection is on Clemson's campus or attempting to access through the VPN. Alternatively, "Ubuntu" is installed via the Linux Subsystem for Windows onto the Computer Engineer's account on the new Music Director PC.
 
 ### 130.127.17.4 (George)
 
@@ -41,9 +42,15 @@ Files
 ├── blog/
 ├── camera/
 ├── wsbf/
-├── Archibald/
-└── ZAutoLib/
+	└── client_build/dj/storage
+		(symlinks to appropriate drives)
+		├── music -> Jemaine
+		└── shows -> Bret*
+├── Bret/     (mount)
+└── Jemaine/  (mount)
 ```
+
+*shows currently points to Jemaine, as that's where recently archived shows are saving. These need to be moved to Bret and have the script updated.
 
 ### 130.127.17.5 (Automatrix)
 
