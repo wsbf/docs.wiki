@@ -46,12 +46,10 @@ Files
 │   └── client_build/dj/storage
 │       │   (symlinks to appropriate drives)
 │       ├── music -> Jemaine
-│       └── shows -> Bret*
+│       └── shows -> Bret
 ├── Bret/     (mount)
 └── Jemaine/  (mount)
 ```
-
-*shows currently points to Jemaine, as that's where recently archived shows are saving. These need to be moved to Bret and have the script updated.
 
 ### 130.127.17.5 (Automatrix)
 
