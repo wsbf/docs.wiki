@@ -40,7 +40,7 @@ __TODO__: Update Automatrix
 		<td>4 GB</td>
 		<td>250 GB RAID 1 (degraded)</td>
 		<td>Old web server for `wsbf.clemson.edu`, RDS Encoding/Decoding</td>
-		<td>It is very old and will probably stop working before any other computer, likely from a dead hard drive.</td>
+		<td>It is very old and will probably stop working before any other computer, likely from a dead hard drive (UPDATE: dead as of 2019).</td>
 	</tr>
 	<tr>
 		<td>George</td>
