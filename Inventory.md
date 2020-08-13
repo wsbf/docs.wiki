@@ -82,7 +82,7 @@ __TODO__: Update Automatrix
 		<td>This is the oldest machine in WSBF. Its hardware limits the number of different streams (in terms of format and bitrate) that we can offer to online listeners.</td>
 	</tr>
 	<tr>
-		<td>(unnamed)</td>
+		<td>Assistantx</td>
 		<td>Studio A</td>
 		<td>130.127.17.40</td>
 		<td>Windows 7</td>
