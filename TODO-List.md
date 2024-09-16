@@ -24,6 +24,7 @@ We have a bunch of computers:
 ... I think that's all of them. It's always been a hassle to manage all of these machines, and there's this constant feeling of discomfort in the background because something could go wrong with any of them at any time. However, there's this practice called "configuration management" which apparently alleviates this burden, and Ansible is one of the leading products in this domain. Might be worth researching at some point.
 
 ### Client-side caching
+`**view the .htaccess file in the root directory of the website files to see how this is currently being implemented.**`
 
 An issue that has occurred frequently as I update the website is that users don't see the change because their browser caches client-side files and doesn't download the new files without a hard refresh (something like Ctrl-Shift-R in most browsers). I have heard that there are HTTP header fields that can control how files are cached but I haven't researched them at all. There might be a way to specify these HTTP fields such that browsers know when to invalidate cached files.
 
